@@ -1,0 +1,14 @@
+[gd_resource type="Theme" format=3 uid="uid://0a62fiap781c"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_j2q5q"]
+content_margin_left = 40.0
+content_margin_top = 20.0
+content_margin_right = 40.0
+content_margin_bottom = 20.0
+bg_color = Color(0, 0, 0, 0.5882353)
+border_width_top = 1
+border_color = Color(0, 0.36078432, 1, 0.5882353)
+
+[resource]
+default_font_size = 24
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_j2q5q")

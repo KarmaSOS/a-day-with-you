@@ -1,0 +1,26 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bg53niubve713"]
+
+[ext_resource type="Texture2D" uid="uid://44gsv642mfet" path="res://Assets/sprites/MC/nara_neutral.png" id="1_5abp2"]
+[ext_resource type="Texture2D" uid="uid://cowuk7nyxyinu" path="res://Assets/sprites/MC/nara_neutral_talk.png" id="2_kgydm"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_5abp2")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_5abp2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_kgydm")
+}],
+"loop": true,
+"name": &"talking",
+"speed": 5.0
+}]

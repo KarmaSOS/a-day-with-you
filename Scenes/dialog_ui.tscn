@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://bxgfaaao504es"]
+
+[ext_resource type="Script" uid="uid://dr7sc4ek2l8fr" path="res://Script/dialog_ui.gd" id="1_dy63b"]
+[ext_resource type="Theme" uid="uid://0a62fiap781c" path="res://resources/new_theme.tres" id="1_ewnsd"]
+
+[sub_resource type="Theme" id="Theme_ewnsd"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ucd2t"]
+font_size = 25
+
+[node name="DialogUI" type="Control" unique_id=1899288291]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_ewnsd")
+script = ExtResource("1_dy63b")
+
+[node name="DialogBox" type="PanelContainer" parent="." unique_id=1434927675]
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -150.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = ExtResource("1_ewnsd")
+
+[node name="DialogLine" type="RichTextLabel" parent="DialogBox" unique_id=1751262086]
+unique_name_in_owner = true
+layout_mode = 2
+bbcode_enabled = true
+text = "Pak budi dan Bu budi"
+
+[node name="SpeakerBox" type="Control" parent="." unique_id=249320091]
+custom_minimum_size = Vector2(200, 50)
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -198.0
+offset_right = 200.0
+offset_bottom = -148.0
+grow_vertical = 0
+
+[node name="Polygon2D" type="Polygon2D" parent="SpeakerBox" unique_id=1054172566]
+position = Vector2(0, -2)
+color = Color(0, 0.36078432, 1, 0.5882353)
+polygon = PackedVector2Array(0, 0, 180, 0, 200, 50, 0, 50)
+
+[node name="SpeakerName" type="Label" parent="SpeakerBox" unique_id=157771429]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -23.5
+offset_top = -11.5
+offset_right = 23.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Name"
+label_settings = SubResource("LabelSettings_ucd2t")
+
+[node name="Control" type="Control" parent="." unique_id=640820346]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -40.0
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="Polygon2D" type="Polygon2D" parent="Control" unique_id=2064906183]
+position = Vector2(-19, -29)
+polygon = PackedVector2Array(0, 0, 40, 25, 0, 50)
+uv = PackedVector2Array(0, 0, 40, 20, 0, 40, 12, 17, 106, -2, -41, -19)

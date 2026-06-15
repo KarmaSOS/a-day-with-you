@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://bn4l4im1c5t8u"]
+
+[ext_resource type="Texture2D" uid="uid://ynxehr55815w" path="res://Assets/img/bgHitam.jpg" id="1_jv6wh"]
+[ext_resource type="Script" uid="uid://bnjr5kcqia5wk" path="res://Script/main_scene.gd" id="1_x6ack"]
+[ext_resource type="PackedScene" uid="uid://xsu0gjonuxea" path="res://Scenes/character.tscn" id="2_0e48y"]
+[ext_resource type="PackedScene" uid="uid://bxgfaaao504es" path="res://Scenes/dialog_ui.tscn" id="3_epypp"]
+
+[node name="MainScene" type="Node2D" unique_id=86811746]
+script = ExtResource("1_x6ack")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1375366070]
+layer = -1
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=1202034482]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_jv6wh")
+expand_mode = 1
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=707889818]
+
+[node name="Control" type="Control" parent="CanvasLayer2" unique_id=919566582]
+layout_mode = 3
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = -40.0
+offset_right = 20.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Character" parent="CanvasLayer2/Control" unique_id=1253605894 instance=ExtResource("2_0e48y")]
+unique_name_in_owner = true
+position = Vector2(0, -256)
+
+[node name="DialogUI" parent="CanvasLayer2" unique_id=1899288291 instance=ExtResource("3_epypp")]
+unique_name_in_owner = true

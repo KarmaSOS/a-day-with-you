@@ -1,0 +1,26 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bgt4502v3v634"]
+
+[ext_resource type="Texture2D" uid="uid://b2xmhbm0jk5uq" path="res://Assets/sprites/NPC1/bora_neutral.png" id="1_o0mcy"]
+[ext_resource type="Texture2D" uid="uid://i80g8aef450" path="res://Assets/sprites/NPC1/bora_neutral_talk.png" id="2_2flm0"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_o0mcy")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_o0mcy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_2flm0")
+}],
+"loop": true,
+"name": &"talking",
+"speed": 5.0
+}]

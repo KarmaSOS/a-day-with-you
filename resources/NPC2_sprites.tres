@@ -1,0 +1,19 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://nky23wu4xety"]
+
+[ext_resource type="Texture2D" uid="uid://bo44dw0hwa2fv" path="res://Assets/sprites/NPC2/lena_neutral.png" id="1_s3lpw"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_s3lpw")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": true,
+"name": &"talking",
+"speed": 5.0
+}]
