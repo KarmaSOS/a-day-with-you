@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://g0q325if1lhx"]
+
+[resource]
+animations = [{
+"frames": [],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": true,
+"name": &"Talking",
+"speed": 5.0
+}]

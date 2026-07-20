@@ -1,0 +1,23 @@
+[gd_resource type="SpriteFrames" load_steps=3 format=3 uid="uid://b0fucmh38cq8t"]
+
+[ext_resource type="Texture2D" uid="uid://bj5xq3pdwliqf" path="res://assets/sprites/Sakura/Sakura_Idle.png" id="1_1j0d5"]
+[ext_resource type="Texture2D" uid="uid://jliyaeldxao3" path="res://assets/sprites/Sakura/Sakura_Talking.png" id="2_rwymp"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_1j0d5")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_rwymp")
+}],
+"loop": true,
+"name": &"Talking",
+"speed": 5.0
+}]

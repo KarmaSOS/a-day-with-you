@@ -1,0 +1,23 @@
+[gd_resource type="SpriteFrames" load_steps=3 format=3 uid="uid://drqgsywsd6j5n"]
+
+[ext_resource type="Texture2D" uid="uid://hpvd5m51htn3" path="res://assets/sprites/Don Quixote/idle Don Quixote (netral).png" id="1_3kn3c"]
+[ext_resource type="Texture2D" uid="uid://crlil4qbw7txc" path="res://assets/sprites/Don Quixote/Don Quixote (netral).png" id="2_6h5te"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_3kn3c")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_6h5te")
+}],
+"loop": true,
+"name": &"Talking",
+"speed": 5.0
+}]

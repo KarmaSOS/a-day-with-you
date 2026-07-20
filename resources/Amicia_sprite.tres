@@ -1,0 +1,23 @@
+[gd_resource type="SpriteFrames" load_steps=3 format=3 uid="uid://i7w8a0oi3gj"]
+
+[ext_resource type="Texture2D" uid="uid://dtx6pgkiej7bt" path="res://assets/sprites/Amicia/Amicia_Idle.png" id="1_7vexv"]
+[ext_resource type="Texture2D" uid="uid://ipesw3shh2nw" path="res://assets/sprites/Amicia/Amicia_Talking.png" id="2_e5b5b"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_7vexv")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_e5b5b")
+}],
+"loop": true,
+"name": &"Talking",
+"speed": 5.0
+}]

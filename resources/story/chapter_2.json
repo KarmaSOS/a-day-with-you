@@ -1,0 +1,20 @@
+[
+	{"location": "sekolah BG", "music": ""},
+	{"speaker": "MC", "text": "Wake up, eat, go to school, and then sleep."},
+	{"speaker": "MC", "text": "That’s the usual routine that I always do."},
+	{"speaker": "MC", "text": "Probably add some games or just lay around on bed without a single thought."},
+	{"speaker": "MC", "text": "I never thought there would be a new variable inserting my life."},
+	{"speaker": "MC", "text": "In my last year of school too."},
+	{"speaker": "MC", "text": "Aah.. I got a message from her."},
+	{"speaker": "Haruka", "text": "[Come to the club room after school is done!!]"},
+	{"speaker": "MC", "text": "She really is full of energy."},
+	{"speaker": "???", "text": "It’s odd seeing you on the phone all the time."},
+	{"speaker": "MC", "text": "?"},
+	{"speaker": "???", "text": "How is it, the club? Have you found it fun?"},
+	{"speaker": "MC", "text": "Oh teacher.. I can’t say much yet, I mean I just joined, you know.."},
+	{"speaker": "Teacher", "text": "Ahaha, You’re right.. Well I hope you have a great time with them."},
+	{"speaker": "Teacher", "text": "Don’t be a gloomer loner all the time, buddy~"},
+	{"speaker": "MC", "text": "Yeah-yeah.."},
+	
+	{"next_scene": "chapter_2_scene2", "transition": "fade"}
+]

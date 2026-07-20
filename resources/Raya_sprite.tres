@@ -1,0 +1,23 @@
+[gd_resource type="SpriteFrames" load_steps=3 format=3 uid="uid://c6btvp74ft6w5"]
+
+[ext_resource type="Texture2D" uid="uid://dmpoyniajyq6s" path="res://assets/sprites/Raya/Raya_Idle.png" id="1_ooao1"]
+[ext_resource type="Texture2D" uid="uid://1occmk4bevyx" path="res://assets/sprites/Raya/Raya_Talking.png" id="2_11dox"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_ooao1")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_11dox")
+}],
+"loop": true,
+"name": &"Talking",
+"speed": 5.0
+}]

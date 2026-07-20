@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bkep1nstwxdvf"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="character3" type="AnimatedSprite2D" parent="."]
+animation = &"Idle"
+flip_h = true

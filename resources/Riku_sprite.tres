@@ -1,0 +1,23 @@
+[gd_resource type="SpriteFrames" load_steps=3 format=3 uid="uid://b8xjfdfgdnv0j"]
+
+[ext_resource type="Texture2D" uid="uid://cowfebmtpwk3w" path="res://assets/sprites/Riku/Riku_Idle.png" id="1_v6h7n"]
+[ext_resource type="Texture2D" uid="uid://bnwx2gcdqrgrh" path="res://assets/sprites/Riku/Riku_Talking.png" id="2_bp6uw"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_v6h7n")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_bp6uw")
+}],
+"loop": true,
+"name": &"Talking",
+"speed": 5.0
+}]

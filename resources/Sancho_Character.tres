@@ -1,0 +1,23 @@
+[gd_resource type="SpriteFrames" load_steps=3 format=3 uid="uid://d388ectcopnmw"]
+
+[ext_resource type="Texture2D" uid="uid://bnye62st7vttw" path="res://assets/sprites/sancho/dark DQ Sancho (Netral).png" id="1_7xvux"]
+[ext_resource type="Texture2D" uid="uid://b54ehh8mvdivq" path="res://assets/sprites/sancho/DQ Sancho (Netral).png" id="2_xm264"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_7xvux")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_xm264")
+}],
+"loop": true,
+"name": &"Talking",
+"speed": 5.0
+}]

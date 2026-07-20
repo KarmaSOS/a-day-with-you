@@ -1,0 +1,23 @@
+[gd_resource type="SpriteFrames" load_steps=3 format=3 uid="uid://bgvwdffplcvxy"]
+
+[ext_resource type="Texture2D" uid="uid://55gpp716y3j3" path="res://Scene/Teacher_Idle.png" id="1_qweeu"]
+[ext_resource type="Texture2D" uid="uid://bjfwueemnni3w" path="res://Scene/Teacher_Talking.png" id="2_klyi0"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_qweeu")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_klyi0")
+}],
+"loop": true,
+"name": &"Talking",
+"speed": 5.0
+}]

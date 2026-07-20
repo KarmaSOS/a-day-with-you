@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://7usb3s6gnjxg"]
+
+[ext_resource type="Script" uid="uid://76lylrv0t23j" path="res://Scripts/character_2.gd" id="1_dw68d"]
+[ext_resource type="SpriteFrames" uid="uid://g0q325if1lhx" path="res://resources/everyone.tres" id="2_du4y0"]
+
+[node name="character2" type="Node2D"]
+script = ExtResource("1_dw68d")
+
+[node name="char2" type="AnimatedSprite2D" parent="."]
+sprite_frames = ExtResource("2_du4y0")
+animation = &"Talking"
+flip_h = true

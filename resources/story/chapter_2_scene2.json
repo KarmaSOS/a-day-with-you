@@ -1,0 +1,15 @@
+[
+	{"location": "Senja", "music": ""},
+	{"speaker": "MC", "text": "Aaah.. It’s over.. Today’s math is very tiring.. I should wash my face first."},
+	{"speaker": "MC", "text": "I washed my face with the running water flow from the tap."},
+	{"speaker": "MC", "text": "?!?"},
+	{"speaker": "Haruka", "text": "Aha! Did I surprise you?"},
+	{"speaker": "MC", "text": "..Of course you did, you didn’t even call me."},
+	{"speaker": "Haruka", "text": "Ahaha.. My bad, I just saw you walking to the tap, so I approached you."},
+	{"speaker": "MC", "text": "At least call me.."},
+	{"speaker": "Haruka", "text": "Hahaha You’re right, C’mon, let’s go to the clubroom now!"},
+	{"speaker": "MC", "text": "With her hand without a slight shame, she holds my hand and drags me to follow."},
+	
+	
+	{"next_scene": "chapter_2_scene3", "transition": "fade"}
+]

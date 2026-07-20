@@ -1,0 +1,117 @@
+[gd_scene load_steps=8 format=3 uid="uid://crxwi8nq3ow58"]
+
+[ext_resource type="Theme" uid="uid://bw1gbkp0xkgnh" path="res://resources/new_theme.tres" id="1_ucd2t"]
+[ext_resource type="Script" uid="uid://c3ntdk36etcht" path="res://Scripts/dialog_ui.gd" id="2_06lel"]
+[ext_resource type="FontFile" uid="uid://c5vy34aq8nv0" path="res://resources/Type_Machine/Type Machine.ttf" id="2_p47hq"]
+[ext_resource type="AudioStream" uid="uid://l2qkjy5fs6so" path="res://assets/Sounds/sfx-blipmale.wav" id="3_fq5rq"]
+[ext_resource type="Script" uid="uid://44hht7e05q41" path="res://Scripts/text_blip_sound.gd" id="4_a2y5r"]
+[ext_resource type="PackedScene" uid="uid://bkp02wrkgb4lq" path="res://Scene/player_choice.tscn" id="5_a2y5r"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_k7tj6"]
+font = ExtResource("2_p47hq")
+font_size = 25
+
+[node name="DialogUI" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_ucd2t")
+script = ExtResource("2_06lel")
+
+[node name="BlipSoundTimer" type="Timer" parent="."]
+unique_name_in_owner = true
+wait_time = 0.09
+
+[node name="TextBlipSound" type="AudioStreamPlayer" parent="."]
+unique_name_in_owner = true
+stream = ExtResource("3_fq5rq")
+volume_db = -34.865
+script = ExtResource("4_a2y5r")
+
+[node name="ChoicesContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ChoiceList" type="VBoxContainer" parent="ChoicesContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="Button" parent="ChoicesContainer/ChoiceList" instance=ExtResource("5_a2y5r")]
+visible = false
+layout_mode = 2
+
+[node name="DialogBox" type="PanelContainer" parent="."]
+custom_minimum_size = Vector2(0, 157)
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="DialogLine" type="RichTextLabel" parent="DialogBox"]
+unique_name_in_owner = true
+layout_mode = 2
+bbcode_enabled = true
+text = "ini [b]jsjdsksdoks"
+scroll_following = true
+scroll_following_visible_characters = true
+
+[node name="SpeakerBox" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -210.0
+offset_right = 202.0
+offset_bottom = -157.0
+grow_vertical = 0
+
+[node name="Polygon2D" type="Polygon2D" parent="SpeakerBox"]
+position = Vector2(0, 3)
+scale = Vector2(1.2, 1)
+color = Color(0, 0.31764707, 0.627451, 0.5882353)
+polygon = PackedVector2Array(0, 0, 170, 0, 200, 50, 0, 50)
+
+[node name="SpeakerName" type="Label" parent="SpeakerBox"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -23.5
+offset_top = -11.5
+offset_right = 23.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Name"
+label_settings = SubResource("LabelSettings_k7tj6")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -59.0
+offset_top = -57.0
+offset_right = -19.0
+offset_bottom = -17.0
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="Polygon2D" type="Polygon2D" parent="Control"]
+polygon = PackedVector2Array(0, 0, 40, 20, 0, 40)

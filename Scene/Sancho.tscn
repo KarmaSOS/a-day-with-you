@@ -1,0 +1,29 @@
+[gd_scene load_steps=4 format=3 uid="uid://c4v1pe0jv5v2d"]
+
+[ext_resource type="Texture2D" uid="uid://b54ehh8mvdivq" path="res://assets/sprites/sancho/DQ Sancho (Netral).png" id="1_vo4ka"]
+[ext_resource type="Texture2D" uid="uid://bnye62st7vttw" path="res://assets/sprites/sancho/dark DQ Sancho (Netral).png" id="2_fitcu"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_cbmd7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_vo4ka")
+}],
+"loop": true,
+"name": &"highlighted",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_fitcu")
+}],
+"loop": true,
+"name": &"no highlight",
+"speed": 5.0
+}]
+
+[node name="Character" type="Node2D"]
+
+[node name="sancho" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_cbmd7")
+animation = &"highlighted"

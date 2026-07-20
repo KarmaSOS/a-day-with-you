@@ -1,0 +1,93 @@
+[gd_scene load_steps=10 format=3 uid="uid://v6m4d8scttdh"]
+
+[ext_resource type="Script" uid="uid://bv45feqdyhuvv" path="res://Scripts/main_scene.gd" id="1_l7vlk"]
+[ext_resource type="Texture2D" uid="uid://cmpbwjn08n7xc" path="res://assets/Castle BG.png" id="1_vfxjo"]
+[ext_resource type="PackedScene" uid="uid://bfm3ljdrm1umr" path="res://Scene/CharacterAnimated.tscn" id="2_l7vlk"]
+[ext_resource type="PackedScene" uid="uid://bqtr0l3167dqa" path="res://Scene/character.tscn" id="3_ly247"]
+[ext_resource type="PackedScene" uid="uid://mwhasm3o57gg" path="res://Scene/tata_letak.tscn" id="3_nr04c"]
+[ext_resource type="PackedScene" uid="uid://crxwi8nq3ow58" path="res://Scene/dialog_ui.tscn" id="4_nr04c"]
+[ext_resource type="PackedScene" uid="uid://7usb3s6gnjxg" path="res://Scene/character_2.tscn" id="5_nr04c"]
+[ext_resource type="PackedScene" uid="uid://bkep1nstwxdvf" path="res://Scene/character_3.tscn" id="8_u8a2y"]
+[ext_resource type="Script" uid="uid://b041lo15g5l54" path="res://Scripts/character_3.gd" id="9_e7n4u"]
+
+[node name="MainScene" type="Node2D"]
+script = ExtResource("1_l7vlk")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+layer = -1
+
+[node name="BackGround" type="TextureRect" parent="CanvasLayer"]
+unique_name_in_owner = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_vfxjo")
+expand_mode = 1
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="."]
+
+[node name="TataLetak" parent="CanvasLayer2" instance=ExtResource("3_nr04c")]
+
+[node name="Control_animasi" type="Control" parent="CanvasLayer2"]
+layout_mode = 3
+anchor_left = 0.23900001
+anchor_top = 1.0
+anchor_right = 0.23900001
+anchor_bottom = 1.0
+offset_left = -0.32800293
+offset_right = -0.32800293
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="CharacterAnimated" parent="CanvasLayer2/Control_animasi" instance=ExtResource("2_l7vlk")]
+unique_name_in_owner = true
+position = Vector2(0, -239)
+scale = Vector2(0.45, 0.45)
+
+[node name="Control_animasi2" type="Control" parent="CanvasLayer2"]
+layout_mode = 3
+anchor_left = 0.732
+anchor_top = 1.0
+anchor_right = 0.73200005
+anchor_bottom = 1.0
+offset_left = 0.73602295
+offset_right = 0.7359619
+
+[node name="character2" parent="CanvasLayer2/Control_animasi2" instance=ExtResource("5_nr04c")]
+unique_name_in_owner = true
+position = Vector2(0, -239)
+scale = Vector2(0.8, 0.8)
+
+[node name="Control_sprite" type="Control" parent="CanvasLayer2"]
+layout_mode = 3
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -40.0
+offset_right = 40.0
+grow_vertical = 0
+
+[node name="Character" parent="CanvasLayer2/Control_sprite" instance=ExtResource("3_ly247")]
+unique_name_in_owner = true
+visible = false
+
+[node name="Control_animasi3" type="Control" parent="CanvasLayer2"]
+visible = false
+layout_mode = 3
+anchor_left = 0.732
+anchor_top = 1.0
+anchor_right = 0.73200005
+anchor_bottom = 1.0
+offset_left = -163.26398
+offset_right = -163.26404
+
+[node name="character_3" parent="CanvasLayer2/Control_animasi3" instance=ExtResource("8_u8a2y")]
+unique_name_in_owner = true
+position = Vector2(0, -239)
+scale = Vector2(0.8, 0.8)
+script = ExtResource("9_e7n4u")
+
+[node name="DialogUI" parent="CanvasLayer2" instance=ExtResource("4_nr04c")]
+unique_name_in_owner = true

@@ -1,0 +1,23 @@
+[gd_resource type="SpriteFrames" load_steps=3 format=3 uid="uid://ciqdack382dfl"]
+
+[ext_resource type="Texture2D" uid="uid://dqix6h1hbhlej" path="res://assets/sprites/Mira/Mira_Idle.png" id="1_nw0e8"]
+[ext_resource type="Texture2D" uid="uid://5vs3hlfdq1ei" path="res://assets/sprites/Mira/Mira_Talking.png" id="2_p72ae"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_nw0e8")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_p72ae")
+}],
+"loop": true,
+"name": &"Talking",
+"speed": 5.0
+}]

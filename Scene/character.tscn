@@ -1,0 +1,32 @@
+[gd_scene load_steps=5 format=3 uid="uid://bqtr0l3167dqa"]
+
+[ext_resource type="Texture2D" uid="uid://b54ehh8mvdivq" path="res://assets/sprites/sancho/DQ Sancho (Netral).png" id="1_wfnr8"]
+[ext_resource type="Texture2D" uid="uid://bnye62st7vttw" path="res://assets/sprites/sancho/dark DQ Sancho (Netral).png" id="2_px5sl"]
+[ext_resource type="Texture2D" uid="uid://crlil4qbw7txc" path="res://assets/sprites/Don Quixote/Don Quixote (netral).png" id="3_0qfo5"]
+[ext_resource type="Texture2D" uid="uid://hpvd5m51htn3" path="res://assets/sprites/Don Quixote/idle Don Quixote (netral).png" id="4_yxww1"]
+
+[node name="Character" type="Node2D"]
+
+[node name="Sancho highlighted" type="Sprite2D" parent="."]
+position = Vector2(0.9999924, 1.0000038)
+scale = Vector2(0.5367847, 0.53678465)
+texture = ExtResource("1_wfnr8")
+offset = Vector2(0, -211)
+
+[node name="Sancho no highlight" type="Sprite2D" parent="."]
+position = Vector2(1, 1)
+scale = Vector2(0.537, 0.537)
+texture = ExtResource("2_px5sl")
+offset = Vector2(0, -211)
+
+[node name="DQ Highlighted" type="Sprite2D" parent="."]
+position = Vector2(1, 1)
+scale = Vector2(0.537, 0.537)
+texture = ExtResource("3_0qfo5")
+offset = Vector2(0, -287)
+
+[node name="DQ no highlight" type="Sprite2D" parent="."]
+position = Vector2(1, 1)
+scale = Vector2(0.537, 0.537)
+texture = ExtResource("4_yxww1")
+offset = Vector2(0, -287)

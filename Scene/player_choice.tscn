@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://bkp02wrkgb4lq"]
+
+[ext_resource type="Theme" uid="uid://bw1gbkp0xkgnh" path="res://resources/new_theme.tres" id="1_l6kt2"]
+
+[node name="Button" type="Button"]
+custom_minimum_size = Vector2(700, 50)
+theme = ExtResource("1_l6kt2")
+text = "This is the first choice"
